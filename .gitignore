@@ -1,0 +1,8 @@
+bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+
+# Personal Advent of Code puzzle inputs
+AdventOfCode2026/Inputs/*.txt

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../AoCHelper/src/AoCHelper/AoCHelper.csproj" />
+  <Project Path="AdventOfCode2026/AdventOfCode2026.csproj" />
+</Solution>

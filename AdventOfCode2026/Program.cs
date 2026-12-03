@@ -5,6 +5,7 @@
         opt.ShowTotalElapsedTimePerDay = true;
         opt.ShowConstructorElapsedTime = true;
         opt.ElapsedTimeFormatSpecifier = "F3";
+        opt.TestHowManyTimes = 500;
     });
 }
 else if (args.Length == 1 &&
